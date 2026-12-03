@@ -15,6 +15,13 @@ I'm a **Data Analyst** who turns raw data into clear answers. I clean and explor
 
 Based in Minya, Egypt. **Available immediately. Open to remote work and relocation.**
 
+## Founder of Clynera
+
+I am the founder of **Clynera**, one of my most important projects. It is a website that helps data analysts clean messy datasets: you upload a file and get it back clean. I handle everything in it myself as its solo founder.
+
+- Website: [clynera.pages.dev](https://clynera.pages.dev)
+- Showcase: [github.com/habibahmed252/clynera-showcase](https://github.com/habibahmed252/clynera-showcase)
+
 ## Featured projects
 
 | Project | What it shows | Tools |
